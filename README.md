@@ -7,7 +7,7 @@ KiCad design files for the custom electronics used in the [MAULT](https://mault.
 | Folder | Board | Description |
 |---|---|---|
 | `mault/` | Main board | ESP32-S3-DevKitC-1 carrier with a PCA9685PW 16-channel servo driver. Powered from a 6 V / 3 A supply; servos run at the full 6 V, logic is regulated on-board. |
-| `LED Bar/` | LED bar | Addressable WS2812B LED bar (8 LEDs). |
+| `LED Bar/` | LED bar | Addressable SKC6812RGBW-NW LED bar (8 LEDs). |
 
 Each board folder contains:
 
@@ -27,7 +27,7 @@ The project's library tables and 3D model paths use `${KIPRJMOD}/../`, so everyt
 
 ## Fabrication
 
-Upload `production/<board>.zip` to your PCB fab. For assembly, use `production/bom.csv` and `production/positions.csv`. These outputs were generated with the KiCad Fabrication Toolkit plugin (settings in `fabrication-toolkit-options.json`).
+Upload `production/<board>.zip` to your PCB fab. For assembly, use `production/bom.csv` and `production/positions.csv`. These outputs were generated with the KiCad Fabrication Toolkit plugin (settings in `fabrication-toolkit-options.json`).  Some parts names may not be correctly identified by the fabricator depending on who you're using.  Due to this, we recommend using JLC PCB for which there is a properly formatted BOM (JLCPCB BOM.xls) located in the production folders and is confirmed to be compatible with their PCBA setup.
 
 ## License
 
